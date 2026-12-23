@@ -1,36 +1,25 @@
 # Colton Thorpe
 
-Cybersecurity student transitioning into IT support, cybersecurity, and Python development | Jasper, Alabama
+**Cybersecurity student building and testing Python tools for small businesses.**
+Founder of [205 Digital Help & Research](https://205-digital-help.netlify.app/) — Jasper, Alabama.
 
-## About
-A.A.S. System Integrated Technology – Cybersecurity student at Bevill State
-Community College (expected April 2027). I build practical Python projects with
-SQLite, Git, and automated tests, and I bring hands-on experience in technical
-operations, safety, problem-solving, and customer service.
+**Seeking:** IT Support, Help Desk, or Cybersecurity Intern roles — graduating April 2027.
 
-**Seeking:** IT Support Technician, Help Desk Technician, Cybersecurity Intern,
-IT Intern, and Junior Python Developer roles.
+## Featured work
 
-## Technical Skills
-- **Programming & tools:** Python, C++, SQL/SQLite, HTML (coursework), Git, GitHub, PowerShell, regular expressions, unit testing
-- **IT & networking:** Linux, hardware/software troubleshooting, network communications, BIOS configuration, IT fundamentals; Cisco cybersecurity coursework in progress
-- **Additional:** CAD software, customer service
+**[DealHunter Portfolio](https://github.com/Goatslayer44/DealHunter-Portfolio)** — Python tool that matches products and calculates resale profit, with SQLite storage, input validation, and 20 automated tests running on GitHub Actions. Built on fictional sample data — the code and the tests are the point.
 
-## Featured Project
-**[DealHunter Portfolio](https://github.com/Goatslayer44/DealHunter-Portfolio)** –
-Python, SQLite and GitHub project with a profit calculator, product
-categorization, SQLite storage, input validation, and 20 unit tests that run
-automatically with GitHub Actions. It uses fictional sample data, with no AI and
-no live marketplace data.
+## Tools I actually use
 
-## Education
-**Bevill State Community College** – A.A.S., System Integrated Technology – Cybersecurity (expected April 2027)
-Current coursework (Fall 2026): CIS 150 Introduction to Computer Logic & Programming ·
-CIS 207 Introduction to Web Development · CIS 251 C Programming (C++)
+Python · pytest · GitHub Actions · SQLite · Git · Linux · Windows troubleshooting
 
-## Experience
-- **Zaxby's** – Cashier / Crew Member, Jasper, AL (Apr 2025 – Present): customer service at the register and drive-thru, order and payment handling, and teamwork in daily operations.
-- **L & S Monuments** – Monument Sales, Setter & Sandblaster, Carbon Hill, AL (2013 – 2024): helped customers select monuments, used CAD to design layouts, prepared stencils for sandblasting, operated a knuckle boom crane for installation, and followed job-site safety procedures.
+## Credentials
 
-## Certifications
-Forklift operator · ServSafe Food Safety
+- A.A.S. System Integrated Technology – Cybersecurity, Bevill State Community College (April 2027)
+- Phi Theta Kappa Honor Society
+- CompTIA Security+ (SY0-701) — spring 2027
+- ServSafe Food Safety · Forklift operator
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/colton-thorpe-41a49024b) · [205 Digital Help & Research](https://205-digital-help.netlify.app/)
